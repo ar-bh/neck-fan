@@ -1,0 +1,20 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+Seeed Studio XIAO ESP32-C3 (not pre-soldered),Part,1,16.99,16.99,https://www.amazon.com/Seeed-Studio-XIAO-ESP32C3-Microcontroller/dp/B0DGX3LSC7/ref=sr_1_1_sspa?crid=1M7P2JV3RVFVW&dib=eyJ2IjoiMSJ9.Sc-Lq9OXZJyUHlWzx-Nfod5_pKtUxbQrOU4L4lpI5a7ZKILAJaxpgB5xnVcosxZwaGx3LpIZC54_Mrr6qEzT5jEUTWs_kRPQufJf9dhFJVTwhqC2ZfxhB2DTAJXOmFsCiny5XuZXsbqtWswBVzmUpEMrlF856kb7tJn7vRxhEpZZsVXBWyPQsbbejcibpDpncpLZN6hcvuEZxlbT-I_Dp4rpkIwyHnI-aGSSx1sMYt4.k0Swb4YrACXA24ekX-AMStiSuE_z-nSembLwTqvw7uo&dib_tag=se&keywords=seeed%2Bstudio%2Bxiao%2Besp32c3&qid=1795728502&sprefix=seeed%2Bstudio%2Bxiao%2Besp32c3%2Caps%2C155&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1,Amazon,Grant,"Digi-Key 1597-113991054-ND, headers not installed. 1 used, 1 spare in case one is damaged while soldering"
+Sunon MF50100V2-1000U-A99 5V 50mm fan (50x50x10mm),Part,2,6.63,13.26,https://www.digikey.com/en/products/detail/sunon-fans/MF50100V2-1000U-A99/9863643,Digi-Key,Grant,"5VDC, 2-wire, 11 CFM"
+ETWOWUP 3.7V 2000mAh LiPo PH 2.0 (4-pack),Part,1,23.99,23.99,https://www.amazon.com/ETWOWUP-Rechargeable-Integrated-Protection-Development/dp/B0H9H61783,Amazon,Grant,"1S with built-in protection circuit, JST-PH 2.0 plug. 1 used, 3 spares. Prime shipping avoids Adafruit's ~$20 ground shipping. Check plug polarity before connecting"
+Adafruit MiniBoost 5V @ 1A (#4654),Part,1,4.95,4.95,https://www.digikey.com/en/products/result?keywords=1528-4654-ND,Digi-Key,Grant,"Digi-Key 1528-4654-ND - TPS61023 1A version, not the 100mA #3661"
+AO3400A N-channel MOSFET (SOT-23),Part,10,0.322,3.22,https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3400A/1855772,Digi-Key,Grant,"10-pack, 1 used, 9 spares (long-term)"
+1N5819 Schottky diode (through-hole),Part,10,0.197,1.97,https://www.digikey.com/en/products/detail/taiwan-semiconductor-corporation/1N5819/7357079,Digi-Key,Grant,"10-pack, 1 used, 9 spares (long-term)"
+Resistor assortment kit (has 100 ohm + 100k) - ELEGOO 525-pc 1% metal film,Part,1,9.99,9.99,https://www.amazon.com/dp/B072BL2VX1,Amazon,Grant,Includes 100 ohm (50pc) and 100k (25pc). Long-term stock.
+6x6mm tactile push buttons (pack) - OCR 180-pc assortment,Part,1,8.59,8.59,https://www.amazon.com/dp/B01MRP025V,Amazon,Grant,10 heights. Long-term stock.
+SS12D00 mini slide switch (pack) - HiLetgo 20-pc,Part,1,5.49,5.49,https://www.amazon.com/dp/B07RTJDW27,Amazon,Grant,"SS-12D00 1P2T. 1 used, 19 spares (long-term)"
+JST-PH 2.0mm connector kit (PCB sockets) - Adafruit #4422,Part,1,8.95,8.95,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4422/11497499,Digi-Key,Grant,PCB sockets for battery and fans. Long-term stock.
+26 AWG stranded silicone wire kit (6 colors) with heat shrink - Fermerry,Part,1,14.99,14.99,https://www.amazon.com/dp/B089D3T1JD,Amazon,Grant,"26 AWG, 6 colors. Long-term stock."
+Custom neck fan PCB (5 boards),PCB,1,22.00,22.00,https://jlcpcb.com,JLCPCB,Grant,"Landed estimate including shipping/fees (headline price is $2, rest is shipping/duty). 1 used, 4 spares."
+Neck band and fan pods,3D printed,1,0.00,0.00,,Home,Grant,Free - printed at home with existing filament
+Digi-Key shipping,Shipping,1,8.59,8.59,,Digi-Key,Grant,FedEx Ground - one consolidated order for all Digi-Key parts
+Amazon shipping,Shipping,1,0.00,0.00,,Amazon,Grant,Free with Prime
+Digi-Key + Amazon sales tax (NJ 6.625% estimate),Tax or fee,1,7.56,7.56,,Digi-Key / Amazon,Grant,Estimated NJ sales tax on Digi-Key and Amazon orders. JLCPCB tax/fees already in its $22 landed line.
+Digi-Key tariff,Tax or fee,1,3.64,3.64,,Digi-Key,Grant,Estimated tariff shown in Digi-Key cart
+Contingency buffer,Tax or fee,1,10.00,10.00,,,Grant,Covers price changes and shipping/tariff differences - no reimbursements
+Total,,,,164.18,,,,
